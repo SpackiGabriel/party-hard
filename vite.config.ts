@@ -8,6 +8,7 @@ import glsl from "vite-plugin-glsl";
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: "/party-hard/",
   plugins: [react(), tailwindcss(), babel({ presets: [reactCompilerPreset()] }), glsl()],
   server: { port: 3000 },
   resolve: {
