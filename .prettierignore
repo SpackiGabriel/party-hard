@@ -1,0 +1,9 @@
+dist
+coverage
+node_modules
+node_modules/.tmp
+pnpm-lock.yaml
+*.tsbuildinfo
+.skill-sources/
+referências/
+.venv/

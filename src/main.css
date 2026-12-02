@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: system-ui, sans-serif;
+    color: #f3f3f3;
+    background: #101010;
+    font-synthesis: none;
+  }
+  body {
+    margin: 0;
+    min-width: 0;
+  }
+}
+
+.landing {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  display: grid;
+  align-items: start;
+  overflow: hidden;
+}
+
+.scene,
+.scene-fallback {
+  position: absolute;
+  inset: 0;
+}
+
+.scene {
+  z-index: -1;
+}
+
+.scene-fallback {
+  background: radial-gradient(ellipse at center, #343434, #101010 68%);
+}
+
+.scene canvas {
+  display: block;
+}
+
+.intro {
+  pointer-events: none;
+  padding: max(1.5rem, env(safe-area-inset-top)) max(1.5rem, env(safe-area-inset-right)) 1.5rem
+    max(1.5rem, env(safe-area-inset-left));
+}
+
+.intro h1 {
+  font-size: clamp(2.5rem, 9vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 0.5rem 0 1rem;
+}
+
+.intro p {
+  max-width: 32rem;
+  color: #d0d0d0;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}

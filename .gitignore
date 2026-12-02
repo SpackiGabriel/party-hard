@@ -8,3 +8,10 @@ dist/
 /.skill-sources/
 /.venv/
 __pycache__/
+*.log
+*.local
+dist-ssr/
+.idea/
+.DS_Store
+coverage/
+*.tsbuildinfo
