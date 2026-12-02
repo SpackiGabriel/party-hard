@@ -1,0 +1,65 @@
+{
+  "awesome-design-md": {
+    "repo": "VoltAgent/awesome-design-md",
+    "commit": "fcc70284932276d085f01ef9f83edde90b1258cb",
+    "license": "MIT",
+    "include": [
+      "README.md",
+      "LICENSE",
+      "design-md/**/DESIGN.md"
+    ]
+  },
+  "react-bits": {
+    "repo": "DavidHDev/react-bits",
+    "commit": "249231e58bac4a16e209634509ace340beab6e6e",
+    "license": "custom; read LICENSE.md",
+    "include": [
+      "README.md",
+      "LICENSE.md",
+      "public/r/registry.json",
+      "src/docs/McpServer.jsx"
+    ]
+  },
+  "anymachine": {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "license": "MIT",
+    "include": [
+      "README.md",
+      "PIPELINE.md",
+      "LICENSE",
+      "laptop/scripts/*.py",
+      "backpacks/scripts/*.py",
+      "quadruped/scripts/*.py",
+      "spider/scripts/*.py",
+      "stilt/*.py"
+    ]
+  },
+  "blender-to-web": {
+    "repo": "cth9191/blender-to-web",
+    "commit": "b591a0ab512c37c05ba9b8ea2168b66104bc9115",
+    "license": "not declared; reference only",
+    "include": [
+      "README.md",
+      "SKILL.md",
+      "references/*.md",
+      "package-manifest.json",
+      "package-validation.json"
+    ]
+  },
+  "oil-motion": {
+    "repo": "oil-oil/oil-motion",
+    "commit": "ac8e5a945ea7b0835066250952ba976b15044c85",
+    "license": "MIT",
+    "include": [
+      "README.en.md",
+      "README.md",
+      "LICENSE",
+      "SKILL.md",
+      "references/*.md",
+      "scripts/*.py",
+      "scripts/requirements*.txt",
+      "agents/*.yaml"
+    ]
+  }
+}
