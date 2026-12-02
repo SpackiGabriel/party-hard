@@ -23,3 +23,7 @@ No paid API calls, global installation or secret access without user authorizati
 Stack: Vite, React, TypeScript, Tailwind, React Three Fiber, Three.js and Drei. Use the pinned pnpm via Corepack; run `corepack pnpm build` and `corepack pnpm lint` before delivery. Keep the static landing page separate from lazy-loaded WebGL; avoid backend, extra frameworks and premature dependencies.
 
 Mobile first: touch, portrait composition, legible HTML, reduced motion and static fallback. Test on real phones, including iOS Safari and Instagram's in-app browser. No hover-only controls. Avoid visual clutter. Keep render-on-demand when possible, cap pixel ratio, compress GLB/textures and avoid unnecessary real-time shadows. Final art direction is not yet approved.
+
+## Project continuity
+
+Keep the [Notion project hub](https://app.notion.com/p/42a7128bb02781e6abd0e0b16625a5c6) current as part of completing meaningful work, without waiting for a separate reminder. Record decisions, experiment outcomes and changed blockers in the appropriate existing area (Moodboard, Laboratório criativo or [Produção](https://app.notion.com/p/42a7128bb0278141858dcbd832b1343b)). Replace stale status rather than appending duplicate reports. Git remains the source of truth for technical implementation; link relevant commits and distinguish verified results from proposals. Use the connected Notion tool only when available; if unavailable, report that the workspace was not synchronized. Do not store personal guest data, secrets or private invitation tokens in project notes.
